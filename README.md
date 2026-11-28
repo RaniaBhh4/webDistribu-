@@ -44,10 +44,18 @@ Code source : `backend/backend/microservices/`
 
 Rendu (réponses, logs, captures) : [documentation/atelier6](documentation/atelier6/README.md)
 
+## Atelier 7 – OpenFeign
+
+- Candidat appelle Job via un client Feign (`JobClient`).
+- Endpoints : `/mic1/candidates/jobs`, `/mic1/candidates/jobs/{id}`, `/mic1/candidates/{id}/favorite-jobs`.
+
+Rendu : [documentation/atelier7](documentation/atelier7/README.md)
+
 ## Captures
 
 - Ateliers 1 et 2 (Eureka + Actuator) : **[Rendu.pdf](Rendu.pdf)**
 - Atelier 6 (API Gateway) : **[documentation/atelier6](documentation/atelier6/README.md)**
+- Atelier 7 (OpenFeign) : **[documentation/atelier7](documentation/atelier7/README.md)**
 
 ## Lancement
 
