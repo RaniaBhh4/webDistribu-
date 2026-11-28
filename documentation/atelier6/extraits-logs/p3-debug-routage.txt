@@ -1,0 +1,26 @@
+# Partie 3 - 2.a : logs DEBUG (org.springframework.cloud.gateway + reactor.netty.http.client) pour UNE requete
+
+21:37:47.137 DEBUG [ctor-http-nio-2] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:37:47.137 DEBUG [ctor-http-nio-2] o.s.c.g.h.RoutePredicateHandlerMapping   : Mapping [Exchange: GET http://localhost:8080/mic1/candidates] to Route{id='CANDIDAT', uri=lb://candidat, order=0, predicate=Paths: [/mic1/**], match trailing slash: true, gatewayFi
+21:37:47.137 DEBUG [ctor-http-nio-2] o.s.c.g.h.RoutePredicateHandlerMapping   : [696d919c-1] Mapped to org.springframework.cloud.gateway.handler.FilteringWebHandler@13aa821c
+21:37:47.138 DEBUG [ctor-http-nio-2] o.s.c.g.handler.FilteringWebHandler      : Sorted gatewayFilterFactories: [[GatewayFilterAdapter{delegate=org.springframework.cloud.gateway.filter.RemoveCachedBodyFilter@738a815c}, order = -2147483648], [GatewayFilterAdapte
+21:37:47.172 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition CANDIDAT applying {_genkey_0=/mic1/**} to Path
+21:37:47.173 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: CANDIDAT
+21:37:47.173 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition JOB applying {_genkey_0=/api/jobs/**, _genkey_1=/api/categories/**} to Path
+21:37:47.173 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: JOB
+21:37:47.173 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition CANDIDATURE applying {_genkey_0=/mic3/**} to Path
+21:37:47.174 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: CANDIDATURE
+21:37:47.174 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition MEETING applying {_genkey_0=/api/meetings/**} to Path
+21:37:47.174 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: MEETING
+21:37:47.174 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition NOTIFICATION applying {_genkey_0=/api/notifications/**} to Path
+21:37:47.175 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: NOTIFICATION
+21:37:47.175 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition CANDIDAT-DOCS applying {_genkey_0=/candidat/v3/api-docs/**} to Path
+21:37:47.175 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition CANDIDAT-DOCS applying filter {_genkey_0=/candidat/(?<segment>.*), _genkey_1=/${segment}} to RewritePath
+21:37:47.175 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: CANDIDAT-DOCS
+21:37:47.176 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition JOB-DOCS applying {_genkey_0=/job/v3/api-docs/**} to Path
+21:37:47.176 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition JOB-DOCS applying filter {_genkey_0=/job/(?<segment>.*), _genkey_1=/${segment}} to RewritePath
+21:37:47.176 DEBUG [ctor-http-nio-2] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: JOB-DOCS
+21:37:47.177 DEBUG [ctor-http-nio-2] o.s.c.g.filter.GatewayMetricsFilter      : New routes count: 7
+21:37:47.197 DEBUG [ctor-http-nio-2] g.f.h.o.ObservedRequestHttpHeadersFilter : Will instrument the HTTP request headers [Host:"localhost:8080", User-Agent:"curl/8.15.0", Accept:"*/*"]
+21:37:47.200 DEBUG [ctor-http-nio-2] g.f.h.o.ObservedRequestHttpHeadersFilter : Client observation  {name=http.client.requests(null), error=null, context=name='http.client.requests', contextualName='null', error='null', lowCardinalityKeyValues=[http.method='GE
+21:37:47.305 DEBUG [ctor-http-nio-2] r.netty.http.client.HttpClientConnect    : [7814cad1-1, L:/192.168.1.134:64566 - R:/192.168.1.134:8091] Handler is being applied: {uri=http://192.168.1.134:8091/mic1/candidates, method=GET}

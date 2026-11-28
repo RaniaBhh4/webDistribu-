@@ -16,6 +16,7 @@ ESPRIT – Année universitaire 2026-2027
 | Candidature   | Spring Boot + MySQL | 8085 | CANDITATURE     |
 | Meeting       | Node.js / Express   | 8083 | MEETING         |
 | Notification  | Python / FastAPI    | 8084 | NOTIFICATION    |
+| **API Gateway** | Spring Cloud Gateway | **8080** | GATEWAY |
 
 Code source : `backend/backend/microservices/`
 
@@ -32,13 +33,25 @@ Code source : `backend/backend/microservices/`
 - `eureka.client.healthcheck.enabled=true` : Job passe **DOWN** dans Eureka quand MySQL est arrêté.
 - Meeting et Notification : routes `GET /health` et `GET /info`, déclarées dans Eureka (`healthCheckUrl` / `statusPageUrl`).
 
+## Atelier 6 – API Gateway
+
+- Module `gateway` (port 8080, point d'entrée unique), enregistré dans Eureka.
+- Routes statiques (`http://localhost:...`) et dynamiques (`lb://...`), en classe Java et en `application.properties` (un profil Spring par méthode).
+- Load balancing : Round Robin par défaut ; Random appliqué uniquement à Candidat (`@LoadBalancerClient`).
+- Portail Swagger unifié : http://localhost:8080/swagger-ui.html (Candidat + Job).
+- Collection Postman : `documentation/atelier6/Atelier_API_Gateway.postman_collection.json`.
+- Bonus : Circuit Breaker Resilience4j avec repli `/fallback/candidat`.
+
+Rendu (réponses, logs, captures) : [documentation/atelier6](documentation/atelier6/README.md)
+
 ## Captures
 
-Toutes les captures (Eureka + Actuator) sont dans **[Rendu.pdf](Rendu.pdf)**.
+- Ateliers 1 et 2 (Eureka + Actuator) : **[Rendu.pdf](Rendu.pdf)**
+- Atelier 6 (API Gateway) : **[documentation/atelier6](documentation/atelier6/README.md)**
 
 ## Lancement
 
-Ordre : MySQL → Eureka → Candidat / Job / Candidature → Meeting → Notification.
+Ordre : MySQL → Eureka → Candidat / Job / Candidature → Meeting → Notification → Gateway.
 
 ```powershell
 # Services Spring Boot (dans le dossier de chaque service)

@@ -1,0 +1,27 @@
+# Question 3 - @LoadBalancerClient(name = "candidat") -> RandomLoadBalancer
+# 2 instances CANDIDAT (8081, 8091) - 12 x GET http://localhost:8080/mic1/candidates
+
+21:39:01.581 DEBUG [ctor-http-nio-2] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:39:01.762 DEBUG [ctor-http-nio-2] r.netty.http.client.HttpClientConnect    : [c88fdc10-1, L:/192.168.1.134:64615 - R:/192.168.1.134:8091] Handler is being applied: {uri=http://192.168.1.134:8091/mic1/candidates, method=GET}
+21:39:01.833 DEBUG [ctor-http-nio-3] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:39:01.836 DEBUG [ctor-http-nio-2] r.netty.http.client.HttpClientConnect    : [c88fdc10-2, L:/192.168.1.134:64615 - R:/192.168.1.134:8091] Handler is being applied: {uri=http://192.168.1.134:8091/mic1/candidates, method=GET}
+21:39:01.915 DEBUG [ctor-http-nio-4] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:39:01.920 DEBUG [ctor-http-nio-4] r.netty.http.client.HttpClientConnect    : [cb5327a4-1, L:/192.168.1.134:64618 - R:/192.168.1.134:8081] Handler is being applied: {uri=http://192.168.1.134:8081/mic1/candidates, method=GET}
+21:39:01.951 DEBUG [ctor-http-nio-5] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:39:01.952 DEBUG [ctor-http-nio-4] r.netty.http.client.HttpClientConnect    : [cb5327a4-2, L:/192.168.1.134:64618 - R:/192.168.1.134:8081] Handler is being applied: {uri=http://192.168.1.134:8081/mic1/candidates, method=GET}
+21:39:02.014 DEBUG [ctor-http-nio-6] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:39:02.017 DEBUG [ctor-http-nio-2] r.netty.http.client.HttpClientConnect    : [c88fdc10-3, L:/192.168.1.134:64615 - R:/192.168.1.134:8091] Handler is being applied: {uri=http://192.168.1.134:8091/mic1/candidates, method=GET}
+21:39:02.059 DEBUG [ctor-http-nio-7] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:39:02.061 DEBUG [ctor-http-nio-4] r.netty.http.client.HttpClientConnect    : [cb5327a4-3, L:/192.168.1.134:64618 - R:/192.168.1.134:8081] Handler is being applied: {uri=http://192.168.1.134:8081/mic1/candidates, method=GET}
+21:39:02.092 DEBUG [ctor-http-nio-8] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:39:02.094 DEBUG [ctor-http-nio-4] r.netty.http.client.HttpClientConnect    : [cb5327a4-4, L:/192.168.1.134:64618 - R:/192.168.1.134:8081] Handler is being applied: {uri=http://192.168.1.134:8081/mic1/candidates, method=GET}
+21:39:02.123 DEBUG [ctor-http-nio-9] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:39:02.124 DEBUG [ctor-http-nio-4] r.netty.http.client.HttpClientConnect    : [cb5327a4-5, L:/192.168.1.134:64618 - R:/192.168.1.134:8081] Handler is being applied: {uri=http://192.168.1.134:8081/mic1/candidates, method=GET}
+21:39:02.168 DEBUG [tor-http-nio-10] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:39:02.169 DEBUG [ctor-http-nio-2] r.netty.http.client.HttpClientConnect    : [c88fdc10-4, L:/192.168.1.134:64615 - R:/192.168.1.134:8091] Handler is being applied: {uri=http://192.168.1.134:8091/mic1/candidates, method=GET}
+21:39:02.238 DEBUG [tor-http-nio-11] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:39:02.239 DEBUG [ctor-http-nio-2] r.netty.http.client.HttpClientConnect    : [c88fdc10-5, L:/192.168.1.134:64615 - R:/192.168.1.134:8091] Handler is being applied: {uri=http://192.168.1.134:8091/mic1/candidates, method=GET}
+21:39:02.295 DEBUG [tor-http-nio-12] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:39:02.296 DEBUG [ctor-http-nio-4] r.netty.http.client.HttpClientConnect    : [cb5327a4-6, L:/192.168.1.134:64618 - R:/192.168.1.134:8081] Handler is being applied: {uri=http://192.168.1.134:8081/mic1/candidates, method=GET}
+21:39:02.326 DEBUG [tor-http-nio-13] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:39:02.328 DEBUG [ctor-http-nio-2] r.netty.http.client.HttpClientConnect    : [c88fdc10-6, L:/192.168.1.134:64615 - R:/192.168.1.134:8091] Handler is being applied: {uri=http://192.168.1.134:8091/mic1/candidates, method=GET}

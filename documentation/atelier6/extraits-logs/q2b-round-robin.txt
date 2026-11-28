@@ -1,0 +1,20 @@
+# Question 2.b - profil dynamique, @LoadBalancerClient desactive (aucune strategie configuree)
+# 2 instances CANDIDAT (8081, 8091) - 8 x GET http://localhost:8080/mic1/candidates
+# Logs : org.springframework.cloud.gateway=DEBUG et reactor.netty.http.client=DEBUG
+
+21:37:47.137 DEBUG [ctor-http-nio-2] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:37:47.305 DEBUG [ctor-http-nio-2] r.netty.http.client.HttpClientConnect    : [7814cad1-1, L:/192.168.1.134:64566 - R:/192.168.1.134:8091] Handler is being applied: {uri=http://192.168.1.134:8091/mic1/candidates, method=GET}
+21:37:47.602 DEBUG [ctor-http-nio-3] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:37:47.606 DEBUG [ctor-http-nio-3] r.netty.http.client.HttpClientConnect    : [5fea9681-1, L:/192.168.1.134:64568 - R:/192.168.1.134:8081] Handler is being applied: {uri=http://192.168.1.134:8081/mic1/candidates, method=GET}
+21:37:47.664 DEBUG [ctor-http-nio-4] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:37:47.666 DEBUG [ctor-http-nio-2] r.netty.http.client.HttpClientConnect    : [7814cad1-2, L:/192.168.1.134:64566 - R:/192.168.1.134:8091] Handler is being applied: {uri=http://192.168.1.134:8091/mic1/candidates, method=GET}
+21:37:47.716 DEBUG [ctor-http-nio-5] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:37:47.718 DEBUG [ctor-http-nio-3] r.netty.http.client.HttpClientConnect    : [5fea9681-2, L:/192.168.1.134:64568 - R:/192.168.1.134:8081] Handler is being applied: {uri=http://192.168.1.134:8081/mic1/candidates, method=GET}
+21:37:47.788 DEBUG [ctor-http-nio-6] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:37:47.790 DEBUG [ctor-http-nio-2] r.netty.http.client.HttpClientConnect    : [7814cad1-3, L:/192.168.1.134:64566 - R:/192.168.1.134:8091] Handler is being applied: {uri=http://192.168.1.134:8091/mic1/candidates, method=GET}
+21:37:47.838 DEBUG [ctor-http-nio-7] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:37:47.842 DEBUG [ctor-http-nio-3] r.netty.http.client.HttpClientConnect    : [5fea9681-3, L:/192.168.1.134:64568 - R:/192.168.1.134:8081] Handler is being applied: {uri=http://192.168.1.134:8081/mic1/candidates, method=GET}
+21:37:47.880 DEBUG [ctor-http-nio-8] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:37:47.881 DEBUG [ctor-http-nio-2] r.netty.http.client.HttpClientConnect    : [7814cad1-4, L:/192.168.1.134:64566 - R:/192.168.1.134:8091] Handler is being applied: {uri=http://192.168.1.134:8091/mic1/candidates, method=GET}
+21:37:47.927 DEBUG [ctor-http-nio-9] o.s.c.g.h.RoutePredicateHandlerMapping   : Route matched: CANDIDAT
+21:37:47.928 DEBUG [ctor-http-nio-3] r.netty.http.client.HttpClientConnect    : [5fea9681-4, L:/192.168.1.134:64568 - R:/192.168.1.134:8081] Handler is being applied: {uri=http://192.168.1.134:8081/mic1/candidates, method=GET}
